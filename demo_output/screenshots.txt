@@ -1,0 +1,17 @@
+file 'C:/Users/ASUS/programs/project/BHOJAN_COMPLETE_PROJECT/BHOJAN/demo_output/screenshots/01-dashboard.png'
+duration 10
+file 'C:/Users/ASUS/programs/project/BHOJAN_COMPLETE_PROJECT/BHOJAN/demo_output/screenshots/02-pantry-management.png'
+duration 10
+file 'C:/Users/ASUS/programs/project/BHOJAN_COMPLETE_PROJECT/BHOJAN/demo_output/screenshots/03-add-ingredient.png'
+duration 10
+file 'C:/Users/ASUS/programs/project/BHOJAN_COMPLETE_PROJECT/BHOJAN/demo_output/screenshots/04-expiry-alerts.png'
+duration 10
+file 'C:/Users/ASUS/programs/project/BHOJAN_COMPLETE_PROJECT/BHOJAN/demo_output/screenshots/05-meal-recommendations.png'
+duration 10
+file 'C:/Users/ASUS/programs/project/BHOJAN_COMPLETE_PROJECT/BHOJAN/demo_output/screenshots/06-meal-planner.png'
+duration 10
+file 'C:/Users/ASUS/programs/project/BHOJAN_COMPLETE_PROJECT/BHOJAN/demo_output/screenshots/07-grocery-list.png'
+duration 10
+file 'C:/Users/ASUS/programs/project/BHOJAN_COMPLETE_PROJECT/BHOJAN/demo_output/screenshots/08-ammu-assistant.png'
+duration 10
+file 'C:/Users/ASUS/programs/project/BHOJAN_COMPLETE_PROJECT/BHOJAN/demo_output/screenshots/08-ammu-assistant.png'
