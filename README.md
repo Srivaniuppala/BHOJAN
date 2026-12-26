@@ -137,3 +137,52 @@ npm run build
 2. **External Grocery Prices**: Estimated costs in **₹ INR** come from BHOJAN's curated Indian ingredient reference catalog rather than live supermarket APIs.
 3. **Nutritional Estimates**: Nutrition values are culinary estimates derived from IFCT / ICMR-NIN reference tables and standard edible-portion weights; BHOJAN is not a medical diagnostic tool.
 4. **URL Recipe Importing**: Sites that block automated HTTP requests (HTTP 401/403/429) or omit JSON-LD `Recipe` schema will return a transparent error guiding you to use **Paste Recipe Text**.
+
+## Demo walkthrough and screenshots
+
+The demo bundle includes a 90-second screen-by-screen walkthrough video and screenshots from the running BHOJAN app. The screenshots are embedded below and are also available in `demo/screenshots/`.
+
+[Open the demo video](demo/BHOJAN-demo.mp4)
+
+### Screenshot links
+
+- [Dashboard](demo/screenshots/01-dashboard.png)
+- [Pantry management](demo/screenshots/02-pantry-management.png)
+- [Add an ingredient](demo/screenshots/03-add-ingredient.png)
+- [Expiry alerts](demo/screenshots/04-expiry-alerts.png)
+- [Meal recommendations](demo/screenshots/05-meal-recommendations.png)
+- [Meal planner](demo/screenshots/06-meal-planner.png)
+- [Grocery list](demo/screenshots/07-grocery-list.png)
+- [AMMU assistant](demo/screenshots/08-ammu-assistant.png)
+
+### Dashboard
+
+![BHOJAN dashboard](demo/screenshots/01-dashboard.png)
+
+### Pantry management
+
+![Pantry inventory](demo/screenshots/02-pantry-management.png)
+
+### Add an ingredient
+
+![Add pantry ingredient form](demo/screenshots/03-add-ingredient.png)
+
+### Expiry alerts
+
+![Expiry alerts](demo/screenshots/04-expiry-alerts.png)
+
+### Meal recommendations
+
+![Meal recommendations](demo/screenshots/05-meal-recommendations.png)
+
+### Meal planner
+
+![Meal planner](demo/screenshots/06-meal-planner.png)
+
+### Grocery list
+
+![Grocery list](demo/screenshots/07-grocery-list.png)
+
+### AMMU AI assistant
+
+![AMMU assistant](demo/screenshots/08-ammu-assistant.png)
